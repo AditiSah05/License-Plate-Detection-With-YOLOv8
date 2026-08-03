@@ -34,7 +34,6 @@ Configuration
 Output
 
 - Video: `Output/output_YYYYMMDD_HHMMSS.mp4` (H.264)
-- Screenshots: `Output/screenshots/capture_YYYYMMDD_HHMMSS.jpg`
 - Logs: `detection.log` (optional)
 
 Performance
